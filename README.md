@@ -7,6 +7,7 @@ I build test automation for network devices and AI-powered tools with Python and
 
 ### 🔧 What I work with
 - **Testing & Automation:** Puppeteer, SSH/CLI automation, functional / regression / integration testing
+- **RF Testing:** VSWR measurement, RF troubleshooting, 4G network equipment support, spectrum analyzer
 - **Languages:** Python, JavaScript, SQL
 - **Backend:** Node.js, Express.js, Django, REST APIs
 - **AI Tools:** LLM API integration, OpenRouter API, prompt engineering, AI assistant development
@@ -21,6 +22,6 @@ I build test automation for network devices and AI-powered tools with Python and
 - 🤖 **[MM-Personal-MCP-Server](https://github.com/marimuthub-dev/MM-Personal-MCP-Server)** — Personal Python MCP server for Muse integration
 
 ### 🌐 Connect with me
-- Portfolio: https://muse.ai/s/3d-portfolio-ixi6xymxssxjxyxlxs/JfrgNbb5o6agCN6sb9ppzIfTkk2D2KmlfgeiT1nYxp0
+- Portfolio: https://marimuthub-dev.github.io/-Portfolio/
 - LinkedIn: https://www.linkedin.com/in/marimuthu-b-05810327b/
 - Email: marimuthub0707@gmail.com
