@@ -15,10 +15,10 @@ I build test automation for network devices and AI-powered tools with Python and
 - **Currently learning:** Playwright, API automation testing, test planning & test case design
 
 ### 🚀 Featured projects
-- 🍔 **[Foodyra](https://github.com/Marimuthu0707/Foodyra)** — Food ordering web app (Python, Django, SQLite) · [Live demo](https://foodyra-0tfa.onrender.com)
-- 🎨 **[-Portfolio](https://github.com/Marimuthu0707/-Portfolio)** — My 3D developer portfolio · [Live site](https://marimuthu0707.github.io/-Portfolio/)
-- ✅ **[TASKFOCUS](https://github.com/Marimuthu0707/TASKFOCUS)** — Task management app (React.js) · [Live demo](https://marimuthu0707.github.io/TASKFOCUS/)
-- 🤖 **[MM-Personal-MCP-Server](https://github.com/Marimuthu0707/MM-Personal-MCP-Server)** — Personal Python MCP server for Muse integration
+- 🍔 **[Foodyra](https://github.com/marimuthub-dev/Foodyra)** — Food ordering web app (Python, Django, SQLite) · [Live demo](https://foodyra-0tfa.onrender.com)
+- 🎨 **[-Portfolio](https://github.com/marimuthub-dev/-Portfolio)** — My 3D developer portfolio · [Live site](https://marimuthub-dev.github.io/-Portfolio/)
+- ✅ **[TASKFOCUS](https://github.com/marimuthub-dev/TASKFOCUS)** — Task management app (React.js) · [Live demo](https://marimuthub-dev.github.io/TASKFOCUS/)
+- 🤖 **[MM-Personal-MCP-Server](https://github.com/marimuthub-dev/MM-Personal-MCP-Server)** — Personal Python MCP server for Muse integration
 
 ### 🌐 Connect with me
 - Portfolio: https://muse.ai/s/3d-portfolio-ixi6xymxssxjxyxlxs/JfrgNbb5o6agCN6sb9ppzIfTkk2D2KmlfgeiT1nYxp0
