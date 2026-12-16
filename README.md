@@ -3,7 +3,7 @@
 **Software Test Automation Engineer | AI Tools & LLM Integration**
 📍 Bengaluru, India · SCM Testing Engineer at Tejas Networks
 
-I build test automation for network devices and AI-powered tools with Python and Node.js. My switch testing automation reduced testing time from **25–30 minutes to 3–4 minutes**.
+I have RF testing experience — VSWR measurement, RF troubleshooting and 4G network equipment support with vendor issue resolution at Tejas Networks. Now I build test automation for network devices and AI-powered tools with Python and Node.js. My switch testing automation reduced testing time from **25–30 minutes to 3–4 minutes**.
 
 ### 🔧 What I work with
 - **Testing & Automation:** Puppeteer, SSH/CLI automation, functional / regression / integration testing
