@@ -1,0 +1,26 @@
+# Hi, I'm Marimuthu B 👋
+
+**Software Test Automation Engineer | AI Tools & LLM Integration**
+📍 Bengaluru, India · CSQ Testing Engineer at Tejas Networks
+
+I build test automation for network devices and AI-powered tools with Python and Node.js. My switch testing automation reduced testing time from **25–30 minutes to 3–4 minutes**.
+
+### 🔧 What I work with
+- **Testing & Automation:** Puppeteer, SSH/CLI automation, functional / regression / integration testing
+- **Languages:** Python, JavaScript, SQL
+- **Backend:** Node.js, Express.js, Django, REST APIs
+- **AI Tools:** LLM API integration, OpenRouter API, prompt engineering, AI assistant development
+- **Databases:** PostgreSQL, MySQL, SQLite
+- **Frontend:** React.js, HTML5, CSS3
+- **Currently learning:** Playwright, API automation testing, test planning & test case design
+
+### 🚀 Featured projects
+- 🍔 **[Foodyra](https://github.com/Marimuthu0707/Foodyra)** — Food ordering web app (Python, Django, SQLite) · [Live demo](https://foodyra-0tfa.onrender.com)
+- 🎨 **[-Portfolio](https://github.com/Marimuthu0707/-Portfolio)** — My 3D developer portfolio
+- ✅ **[TASKFOCUS](https://github.com/Marimuthu0707/TASKFOCUS)** — Task management app (React.js)
+- 🤖 **[MM-Personal-MCP-Server](https://github.com/Marimuthu0707/MM-Personal-MCP-Server)** — Personal Python MCP server for Muse integration
+
+### 🌐 Connect with me
+- Portfolio: https://muse.ai/s/3d-portfolio-ixi6xymxssxjxyxlxs/JfrgNbb5o6agCN6sb9ppzIfTkk2D2KmlfgeiT1nYxp0
+- LinkedIn: https://www.linkedin.com/in/marimuthu-b-05810327b/
+- Email: marimuthub0707@gmail.com
