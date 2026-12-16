@@ -1,7 +1,7 @@
 # Hi, I'm Marimuthu B 👋
 
 **Software Test Automation Engineer | AI Tools & LLM Integration**
-📍 Bengaluru, India · CSQ Testing Engineer at Tejas Networks
+📍 Bengaluru, India · SCM Testing Engineer at Tejas Networks
 
 I build test automation for network devices and AI-powered tools with Python and Node.js. My switch testing automation reduced testing time from **25–30 minutes to 3–4 minutes**.
 
