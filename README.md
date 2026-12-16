@@ -16,8 +16,8 @@ I build test automation for network devices and AI-powered tools with Python and
 
 ### 🚀 Featured projects
 - 🍔 **[Foodyra](https://github.com/Marimuthu0707/Foodyra)** — Food ordering web app (Python, Django, SQLite) · [Live demo](https://foodyra-0tfa.onrender.com)
-- 🎨 **[-Portfolio](https://github.com/Marimuthu0707/-Portfolio)** — My 3D developer portfolio
-- ✅ **[TASKFOCUS](https://github.com/Marimuthu0707/TASKFOCUS)** — Task management app (React.js)
+- 🎨 **[-Portfolio](https://github.com/Marimuthu0707/-Portfolio)** — My 3D developer portfolio · [Live site](https://marimuthu0707.github.io/-Portfolio/)
+- ✅ **[TASKFOCUS](https://github.com/Marimuthu0707/TASKFOCUS)** — Task management app (React.js) · [Live demo](https://marimuthu0707.github.io/TASKFOCUS/)
 - 🤖 **[MM-Personal-MCP-Server](https://github.com/Marimuthu0707/MM-Personal-MCP-Server)** — Personal Python MCP server for Muse integration
 
 ### 🌐 Connect with me
