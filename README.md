@@ -23,5 +23,5 @@ I have RF testing experience — CLGC, VSWR measurement, RF troubleshooting and 
 
 ### 🌐 Connect with me
 - Portfolio: https://marimuthub-dev.github.io/-Portfolio/
-- LinkedIn: https://www.linkedin.com/in/marimuthu-b-05810327b/
+- LinkedIn: https://www.linkedin.com/in/marimuthub-dev/
 - Email: marimuthub0707@gmail.com
